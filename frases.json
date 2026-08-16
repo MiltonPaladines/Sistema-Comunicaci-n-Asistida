@@ -1,0 +1,52 @@
+[
+    {
+        "x": -184.0,
+        "y": -592.0,
+        "id": 1,
+        "audio": "audios/me_gusta.mp3",
+        "texto": "Me gusta",
+        "children": [
+            3
+        ]
+    },
+    {
+        "x": -20.0,
+        "y": -622.0,
+        "id": 3,
+        "audio": "audios/bailar_en_las_m.mp3",
+        "texto": "bailar en las mañanas",
+        "children": [
+            5
+        ],
+        "mostrar_en_principal": false
+    },
+    {
+        "x": 127.0,
+        "y": -551.0,
+        "id": 5,
+        "audio": "C:/Users/Estac/Desktop/Coco/audios/junto_a_mi_fami.mp3",
+        "texto": "junto a mi familia",
+        "children": [],
+        "mostrar_en_principal": false
+    },
+    {
+        "x": -193.0,
+        "y": -425.0,
+        "id": 7,
+        "audio": "audios/estoy_bien.mp3",
+        "texto": "Estoy bien",
+        "children": [
+            8
+        ],
+        "mostrar_en_principal": true
+    },
+    {
+        "x": -13.0,
+        "y": -451.0,
+        "id": 8,
+        "audio": "audios/gracias_por_pre.mp3",
+        "texto": "Gracias por preguntar",
+        "children": [],
+        "mostrar_en_principal": false
+    }
+]

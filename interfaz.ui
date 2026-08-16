@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>605</width>
+    <height>297</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget{
+    background-color:#313338;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true">QWidget{
+    background-color:#313338;
+    color:#F2F3F5;
+    font-family:&quot;Segoe UI&quot;;
+}</string>
+   </property>
+   <widget class="QSplitter" name="splitter">
+    <property name="geometry">
+     <rect>
+      <x>50</x>
+      <y>10</y>
+      <width>551</width>
+      <height>241</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QSplitter::handle{
+    background:#202225;
+    width:3px;
+}
+
+QSplitter::handle:hover{
+    background:#5865F2;
+}</string>
+    </property>
+    <property name="orientation">
+     <enum>Qt::Horizontal</enum>
+    </property>
+    <widget class="QListWidget" name="list_frases">
+     <property name="styleSheet">
+      <string notr="true">QListWidget{
+    background:#1E1F22;
+    border:none;
+    border-radius:8px;
+    color:white;
+    padding:5px;
+    outline:none;
+    font-size:11pt;
+}
+
+QListWidget::item{
+    padding:8px;
+    border-radius:5px;
+}
+
+QListWidget::item:hover{
+    background:#35373C;
+}
+
+QListWidget::item:selected{
+    background:#5865F2;
+    color:white;
+}</string>
+     </property>
+    </widget>
+    <widget class="QWidget" name="widget" native="true">
+     <widget class="QWidget" name="layoutWidget">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>10</y>
+        <width>131</width>
+        <height>221</height>
+       </rect>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout">
+       <item>
+        <widget class="QPushButton" name="btn_recalibrar">
+         <property name="styleSheet">
+          <string notr="true">QPushButton{
+    background:#5865F2;
+    color:white;
+    border:none;
+    border-radius:6px;
+    padding:6px;
+    font:bold 10pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#4752C4;
+}
+
+QPushButton:pressed{
+    background:#3C45A5;
+}</string>
+         </property>
+         <property name="text">
+          <string>Calibrar</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_config_gestos">
+         <property name="styleSheet">
+          <string notr="true">QPushButton{
+    background:#5865F2;
+    color:white;
+    border:none;
+    border-radius:6px;
+    padding:6px;
+    font:bold 10pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#4752C4;
+}
+
+QPushButton:pressed{
+    background:#3C45A5;
+}</string>
+         </property>
+         <property name="text">
+          <string>Editar Gestos</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_clonar">
+         <property name="styleSheet">
+          <string notr="true">QPushButton{
+    background:#5865F2;
+    color:white;
+    border:none;
+    border-radius:6px;
+    padding:6px;
+    font:bold 10pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#4752C4;
+}
+
+QPushButton:pressed{
+    background:#3C45A5;
+}</string>
+         </property>
+         <property name="text">
+          <string>Clonar voz</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_generar">
+         <property name="styleSheet">
+          <string notr="true">QPushButton{
+    background:#5865F2;
+    color:white;
+    border:none;
+    border-radius:6px;
+    padding:6px;
+    font:bold 10pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#4752C4;
+}
+
+QPushButton:pressed{
+    background:#3C45A5;
+}</string>
+         </property>
+         <property name="text">
+          <string>Generar audio</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_agregar_audio">
+         <property name="styleSheet">
+          <string notr="true">QPushButton{
+    background:#5865F2;
+    color:white;
+    border:none;
+    border-radius:6px;
+    padding:6px;
+    font:bold 10pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#4752C4;
+}
+
+QPushButton:pressed{
+    background:#3C45A5;
+}</string>
+         </property>
+         <property name="text">
+          <string>Agregar audio</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btn_editor_arbol">
+         <property name="styleSheet">
+          <string notr="true">QPushButton{
+    background:#5865F2;
+    color:white;
+    border:none;
+    border-radius:6px;
+    padding:6px;
+    font:bold 10pt &quot;Segoe UI&quot;;
+}
+
+QPushButton:hover{
+    background:#4752C4;
+}
+
+QPushButton:pressed{
+    background:#3C45A5;
+}</string>
+         </property>
+         <property name="text">
+          <string>Personalizar</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>605</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

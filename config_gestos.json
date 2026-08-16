@@ -1,0 +1,42 @@
+{
+    "BOCA": {
+        "accion": "NINGUNA",
+        "sensibilidad": 10.0
+    },
+    "MANO_PAPEL": {
+        "accion": "ACEPTAR",
+        "sensibilidad": 5.0
+    },
+    "MANO_PIEDRA": {
+        "accion": "FLECHA_ABAJO",
+        "sensibilidad": 5.0
+    },
+    "MANO_TIJERA": {
+        "accion": "ABRIR_MENU",
+        "sensibilidad": 5.0
+    },
+    "GIRO_DERECHO": {
+        "accion": "NINGUNA",
+        "sensibilidad": 0.3
+    },
+    "GIRO_IZQUIERDO": {
+        "accion": "NINGUNA",
+        "sensibilidad": 0.12
+    },
+    "OJO_DERECHO_3S": {
+        "accion": "NINGUNA",
+        "sensibilidad": 4.0
+    },
+    "OJO_IZQUIERDO_3S": {
+        "accion": "NINGUNA",
+        "sensibilidad": 4.0
+    },
+    "INCLINACION_DERECHA": {
+        "accion": "NINGUNA",
+        "sensibilidad": 15.0
+    },
+    "INCLINACION_IZQUIERDA": {
+        "accion": "NINGUNA",
+        "sensibilidad": 15.0
+    }
+}
